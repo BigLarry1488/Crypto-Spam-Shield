@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+
+<style>
+
+body {
+    width: 300px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    background: #15202b;
+    color: white;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin: 0 0 15px 0;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.titleIcon {
+    width: 40px;
+    height: 40px;
+}
+
+h2 {
+    margin: 0 0 15px 0;
+    font-size: 20px;
+}
+
+.mode {
+    margin-bottom: 14px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #1e2732;
+}
+
+.mode label {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.description {
+    margin-left: 24px;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #9aa4af;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #2f3b4a;
+    margin: 15px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #1d9bf0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1787d4;
+}
+
+.footer {
+    margin-top: 10px;
+    font-size: 11px;
+    color: #9aa4af;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2 class="title">
+    <img src="icon32.png" class="titleIcon">
+    Crypto Spam Shield
+    <img src="icon32.png" class="titleIcon">
+</h2>
+
+<div class="mode">
+    <label>
+        <input type="radio" name="mode" value="mark">
+        Mark Spam
+    </label>
+
+    <div class="description">
+        Replaces spam posts with a warning card.<br>
+        Most stable mode.
+    </div>
+</div>
+
+<div class="mode">
+    <label>
+        <input type="radio" name="mode" value="hide">
+        Hide Spam
+    </label>
+
+    <div class="description">
+        Completely removes detected spam posts.<br>
+        May occasionally cause feed jumping.
+    </div>
+</div>
+
+
+<div class="mode">
+    <label>
+        <input type="radio" name="mode" value="off">
+        Off
+    </label>
+
+    <div class="description">
+        Disable all filtering.
+    </div>
+</div>
+
+<hr>
+
+<button id="save">
+    Save Settings
+</button>
+
+<div class="footer">
+    Version 1.0
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
